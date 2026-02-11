@@ -1,0 +1,11 @@
+#print("Become the programmer you're meant to be!")
+#Random Emoji Generator using Python modules
+import random
+
+def random_emoji():
+    emojis=['😊','😔','😒','😉','😆','🥰','🥲','🥲','🙄','☹️','😩','😵','😷','😇','🤡','🥺','🫢','👻','😸','🙊','🙉','🙈','🦝','🐻','🪿','🦤','🐥','🐣','🦋','🎋','🎋','🌺']
+    #res=random.choice(emojis)
+    print(f'Random Emoji:\n {random.choice(emojis)}')
+    #print(res)
+    
+random_emoji()
